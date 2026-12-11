@@ -1,0 +1,17 @@
+{
+  "name": "delekhomes-qa-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "fs": "^0.0.1-security"
+  }
+}
