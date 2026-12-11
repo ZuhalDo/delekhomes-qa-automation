@@ -1,0 +1,18 @@
+{
+	"user": {
+		"role" : "user",
+		"name" : "Zuhal",
+		"surname": "Do"
+	},
+	"admin": {
+		"role" : "admin",
+		"name" : "Admin",
+		"surname": "Adminuk"
+	},
+	"realtor": {
+		"role" : "realtor",
+		"name" : "zuzu",
+		"surname": "do"
+	}
+
+}
